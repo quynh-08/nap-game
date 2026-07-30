@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Nạp game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Nạp game</h1>
+
+<p>Nhập thông tin của bạn:</p>
+
+<input type="text" id="ten" placeholder="Tên người chơi"><br><br>
+
+<input type="text" id="id" placeholder="ID người chơi"><br><br>
+
+<select>
+    <option>Free Fire</option>
+    <option>Liên Quân</option>
+    <option>PUBG Mobile</option>
+</select><br><br>
+
+<select id="menhgia">
+    <option>10.000đ</option>
+    <option>20.000đ</option>
+    <option>50.000đ</option>
+    <option>100.000đ</option>
+    <option>200.000đ</option>
+    <option>500.000đ</option>
+</select><br><br>
+
+<button onclick="thanhToan()">Thanh toán</button>
+
+<h3>Quét mã để thanh toán</h3>
+
+<img src="qr.png" width="250"><br><br>
+
+<p><b>Nội dung chuyển khoản:</b>
+<span id="noidung">Tên + ID + Mệnh giá</span>
+</p>
+
+<script>
+
+function thanhToan() {
+    let ten = document.getElementById("ten").value;
+    let id = document.getElementById("id").value;
+    let menhgia = document.getElementById("menhgia").value;
+
+    document.getElementById("noidung").innerHTML =
+        ten + " + " + id + " + " + menhgia;
+
+    alert("Đơn nạp của bạn đã được gửi.");
+}
+</script>
+
+
+    
+</script>
+
+</body>
+</html>
